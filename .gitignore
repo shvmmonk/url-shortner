@@ -1,0 +1,5 @@
+myenv/                   #installed dependencies
+__pycache__/             #python generated cache 
+*.pyc                    #compiled python files
+.env                     #sensitive credentials
+.DS_Store                #macos-generated files
